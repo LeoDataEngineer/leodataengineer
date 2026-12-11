@@ -32,7 +32,7 @@
 - 👯 I’m looking to collaborate on **open-source Data Engineering projects, end-to-end ETL/ELT pipelines, and data-intensive web applications**.
 - 🤔 I’m looking for help with **scaling real-time streaming architectures and high-performance query optimization**.
 - 💬 Ask me about **Python, SQL, PostgreSQL, BigQuery, dbt, DuckDB, Apache Kafka, and building analytics dashboards with Streamlit**.
-- 📫 How to reach me: **[)** | **leomarestradabsas@gmail.com**
+- 📫 How to reach me: **leomarestradabsas@gmail.com**
 
 <p align="left">
 <p align = "center">
